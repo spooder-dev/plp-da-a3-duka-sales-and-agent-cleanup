@@ -47,8 +47,11 @@ Run the notebooks in the following order:
 
 ## Duka Executive Summary
 
-*(Paste the exact Executive Summary you wrote in Task 9 here.)*
-
+Nairobi generated the highest branch revenue with KES 26,106,100 from 376 orders, while Eldoret recorded the lowest revenue with KES 8,844,200 from 117 orders.
+Laptops generated the highest product revenue at KES 41,535,000, while Tablets sold the most units with 691 units, showing that higher-priced products can generate more revenue despite lower sales volumes.
+Weekday sales accounted for 723 orders and KES 51,856,200 in revenue, compared with 277 weekend orders generating KES 19,936,300, although the average order values were very similar.
+April was the best-performing month with KES 13,518,300 in revenue, while June recorded the lowest revenue of KES 10,903,400, representing a 23.98% difference between the two months.
+A total of 83 Premium online orders from Nairobi and Mombasa generated KES 10,218,000 in revenue, and the branch revenue totals calculated in Excel matched the results produced in pandas.
 ---
 
 ## Agent Data Cleaning Summary
